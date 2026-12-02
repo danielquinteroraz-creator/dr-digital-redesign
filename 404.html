@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<script>(() => {
+  if (/^https?:$/.test(location.protocol)) {
+    const base = document.createElement('base');
+    base.href = '/';
+    document.head.append(base);
+  }
+  const stylesheet = document.createElement('link');
+  stylesheet.rel = 'stylesheet';
+  stylesheet.href = 'assets/site.css';
+  document.head.append(stylesheet);
+  document.addEventListener('DOMContentLoaded', () => {
+    for (const link of document.querySelectorAll('[data-href]')) link.href = link.dataset.href;
+    for (const asset of document.querySelectorAll('[data-source]')) asset.src = asset.dataset.source;
+    for (const asset of document.querySelectorAll('[data-srcset]')) asset.srcset = asset.dataset.srcset;
+    const script = document.createElement('script');
+    script.src = 'js/config.js';
+    document.head.append(script);
+  });
+})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Dr. Digital</title>
+<meta name="description" content="Find your way back to Dr. Digital’s homepage, services or contact page.">
+<link rel="canonical" href="https://www.thedrdigital.com/404.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dr. Digital">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Page not found | Dr. Digital">
+<meta property="og:description" content="Find your way back to Dr. Digital’s homepage, services or contact page.">
+<meta property="og:url" content="https://www.thedrdigital.com/404.html">
+<meta property="og:image" content="https://www.thedrdigital.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dr. Digital logo beside a rising data trace">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Page not found | Dr. Digital">
+<meta name="twitter:description" content="Find your way back to Dr. Digital’s homepage, services or contact page.">
+<meta name="twitter:image" content="https://www.thedrdigital.com/assets/og.png">
+<meta name="theme-color" content="#184684">
+<meta name="robots" content="noindex">
+<link rel="icon" data-href="assets/brand/symbol.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" data-href="assets/brand/apple-touch.png">
+<link data-manifest href="site.webmanifest">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.thedrdigital.com/#organisation","name":"Dr. Digital","url":"https://www.thedrdigital.com/","logo":"https://www.thedrdigital.com/assets/brand/dr-digital-logo.png","email":"hello@thedrdigital.com","telephone":"+44 7476 593048","address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"},"sameAs":["https://www.linkedin.com/company/66946365/","https://www.instagram.com/drdigital.marketing/","https://www.facebook.com/DrDigitalUK/","https://x.com/DrDigitalagency"]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+<a class="logo" href="index.html"><picture><source type="image/webp" data-srcset="assets/brand/logo-196.webp 196w, assets/brand/logo-392.webp 392w" sizes="98px"><img data-source="assets/brand/dr-digital-logo.png" alt="Dr. Digital home" width="614" height="338"></picture></a>
+<button class="menu" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button>
+<nav id="primary-nav" class="nav" aria-label="Primary"><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="insights.html">Insights</a><a class="btn" href="contact.html">Call the Dr.</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="subhero clinical-grid"><div class="wrap page-intro"><p class="kicker">404 / Signal lost</p><h1>Flatline — this page has no pulse.</h1><p class="lede">The address may have moved. Get back to live pages below.</p><svg class="page-pulse" viewBox="0 0 900 100" aria-hidden="true"><path d="M0 51h175l17-12 15 24 18-51 19 77 19-38h636" fill="none" vector-effect="non-scaling-stroke"/></svg></div></section><section class=""><div class="wrap"><div class="actions"><a class="btn" href="index.html">Go to homepage</a><a class="btn alt" href="services.html">See services</a><a class="btn" href="contact.html">Call the Dr.</a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap">
+<div class="foot-grid"><a class="logo" href="index.html"><img data-source="assets/brand/logo-white.svg" width="614" height="338" alt="Dr. Digital home"></a>
+<p>Data solutions for SaaS and digital brands.<br>London, United Kingdom</p>
+<nav class="social" aria-label="Social media"><a href="https://www.linkedin.com/company/66946365/">LinkedIn</a><a href="https://www.instagram.com/drdigital.marketing/">Instagram</a><a href="https://www.facebook.com/DrDigitalUK/">Facebook</a><a href="https://x.com/DrDigitalagency">X</a></nav></div>
+<div class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@thedrdigital.com">hello@thedrdigital.com</a><a href="tel:+447476593048" data-config="phone">+44 7476 593048</a></div>
+<p class="micro">© 2026 Dr. Digital</p>
+</div></footer>
+</body>
+</html>

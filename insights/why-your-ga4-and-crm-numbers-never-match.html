@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why your GA4 and CRM numbers never match | Dr. Digital</title>
+<meta name="description" content="Audit event definitions, consent, time zones and attribution to understand why GA4 and your CRM report different totals.">
+<link rel="canonical" href="https://www.thedrdigital.com/insights/why-your-ga4-and-crm-numbers-never-match.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dr. Digital">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Why your GA4 and CRM numbers never match | Dr. Digital">
+<meta property="og:description" content="Audit event definitions, consent, time zones and attribution to understand why GA4 and your CRM report different totals.">
+<meta property="og:url" content="https://www.thedrdigital.com/insights/why-your-ga4-and-crm-numbers-never-match.html">
+<meta property="og:image" content="https://www.thedrdigital.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dr. Digital logo beside a rising data trace">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why your GA4 and CRM numbers never match | Dr. Digital">
+<meta name="twitter:description" content="Audit event definitions, consent, time zones and attribution to understand why GA4 and your CRM report different totals.">
+<meta name="twitter:image" content="https://www.thedrdigital.com/assets/og.png">
+<meta name="theme-color" content="#184684">
+
+<link rel="icon" href="../assets/brand/symbol.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch.png">
+<link data-manifest href="../site.webmanifest">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.thedrdigital.com/#organisation","name":"Dr. Digital","url":"https://www.thedrdigital.com/","logo":"https://www.thedrdigital.com/assets/brand/dr-digital-logo.png","email":"hello@thedrdigital.com","telephone":"+44 7476 593048","address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"},"sameAs":["https://www.linkedin.com/company/66946365/","https://www.instagram.com/drdigital.marketing/","https://www.facebook.com/DrDigitalUK/","https://x.com/DrDigitalagency"]},{"@context":"https://schema.org","@type":"Article","headline":"Why your GA4 and CRM numbers never match","description":"Audit event definitions, consent, time zones and attribution to understand why GA4 and your CRM report different totals.","url":"https://www.thedrdigital.com/insights/why-your-ga4-and-crm-numbers-never-match.html","mainEntityOfPage":"https://www.thedrdigital.com/insights/why-your-ga4-and-crm-numbers-never-match.html","image":"https://www.thedrdigital.com/assets/og.png","author":{"@id":"https://www.thedrdigital.com/#organisation"},"publisher":{"@id":"https://www.thedrdigital.com/#organisation"},"inLanguage":"en-GB"}]</script>
+<script src="../js/config.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+<a class="logo" href="../index.html"><picture><source type="image/webp" srcset="../assets/brand/logo-196.webp 196w, ../assets/brand/logo-392.webp 392w" sizes="98px"><img src="../assets/brand/dr-digital-logo.png" alt="Dr. Digital home" width="614" height="338"></picture></a>
+<button class="menu" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button>
+<nav id="primary-nav" class="nav" aria-label="Primary"><a href="../services.html">Services</a><a href="../work.html">Work</a><a href="../about.html">About</a><a href="../insights.html" aria-current="true">Insights</a><a class="btn" href="../contact.html">Call the Dr.</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="subhero"><div class="wrap"><p class="kicker">Measurement guide</p><h1>Why your GA4 and CRM numbers never match</h1><p class="lede">Audit event definitions, consent, time zones and attribution to understand why GA4 and your CRM report different totals.</p></div></section><section class=""><div class="wrap"><article class="prose"><a class="service-link" href="../insights.html">All insights</a>
+<p>Your GA4 report says you generated 120 leads. Your CRM shows 93. Before changing tags, ask what each number counts. A browser can record a successful form submission while a CRM counts new contacts after deduplication. Both numbers tell you something useful. The job is to identify which differences follow from the definitions and which point to a broken hand-off.</p>
+<h2>1. Agree what qualifies as a lead</h2>
+<p>Write a definition for each stage: accepted submission, new contact, qualified lead and booked demo. Pick one stage to reconcile first. If you’re comparing accepted submissions, check that the GA4 event fires on confirmed success rather than when someone clicks the submit button. In the CRM, find the submission activity, which may include repeat enquiries attached to an existing contact. A weekly export of contacts created can miss these entirely.</p>
+<p>Use the same time zone and date field. A submission at 23:58 may reach the CRM after midnight. Keep submitted-at and created-at timestamps in your comparison so you can see what crossed the reporting boundary. Use a finished week and allow your normal processing time before you export.</p>
+<h2>2. Follow a handful of submissions</h2>
+<p>Test each important form, including embedded forms and pages where the confirmation appears without a reload. With consent granted, use Tag Assistant and GA4 DebugView to see whether one success produces one event. Try a validation error and a refresh after success. Check the CRM for each test and record whether it created a new contact, updated an existing contact or failed to arrive.</p>
+<p>Repeat with consent declined, using the site’s actual consent settings. Browser protections, denied consent and ad blockers can affect what GA4 can observe while a form still sends an enquiry to your CRM. Keep those differences visible in your counts. Follow your privacy rules when testing and avoid sending email addresses, names or other personal details to GA4.</p>
+<h2>3. Check where campaign credit comes from</h2>
+<p>GA4 can assign key event credit across several interactions. A CRM might store the first known source or overwrite a source field on each new enquiry. The same lead can therefore belong to different channels in two reports even when the overall counts are close. In GA4, confirm whether you’re viewing an event-, session- or user-scoped traffic dimension. Event-scoped reports can reflect fractional credit under data-driven attribution. <a href="https://support.google.com/analytics/answer/16291112?hl=en">Google Analytics attribution documentation</a></p>
+<p>Test redirects and cross-domain forms with a tagged link. Confirm that the campaign parameters survive the journey and land in the intended CRM fields. Record original source and latest source separately if both matter to your team. Document which one is used for campaign reporting.</p>
+<h2>4. Keep a reconciliation log</h2>
+<p>Make a weekly table for accepted submissions, submissions observed in GA4, CRM submissions, new contacts and qualified leads. Group discrepancies by form and date first. Track repeat submissions, expected consent-related differences and unexplained gaps separately. If the unexplained gap is concentrated on one form or begins after a release, check the relevant tag, form integration or CRM workflow before investigating the entire funnel.</p>
+<p>Where your privacy and consent setup permits it, a dedicated opaque submission reference can help your team trace one accepted submission across approved systems. If an event-level match isn’t appropriate, use controlled tests and aggregate comparisons. Keep any reconciliation exports in a restricted location and delete them when the work is complete.</p>
+<p>For example, if duplicate enquiries account for most of the difference, report submissions and unique contacts as two metrics. If CRM submissions trail accepted forms and the missing records cluster on one landing page, inspect that page’s integration logs and check the CRM’s field mapping. Keep a note of what you ruled out and the first date the gap appeared. After applying a fix, run the same tests and compare a fresh reporting window.</p>
+<h2>Choose a source for each decision</h2>
+<p>Use web analytics to see how people navigate and where they drop out. Use the CRM to measure qualified pipeline and revenue. Write down which system owns each KPI, which definitions apply and how often you’ll review unexpected changes. Then a disagreement becomes a specific question your team can answer instead of a weekly argument over which dashboard to trust.</p></article></div></section><section class="dark"><div class="wrap"><div class="split"><div><p class="kicker">Start with your data</p><h2>Call the Dr.</h2><p class="lede">Tell us where the numbers stop making sense.</p></div><div><a class="btn" href="../contact.html">Start a conversation</a></div></div></div></section>
+</main>
+<footer class="footer"><div class="wrap">
+<div class="foot-grid"><a class="logo" href="../index.html"><img src="../assets/brand/logo-white.svg" width="614" height="338" alt="Dr. Digital home"></a>
+<p>Data solutions for SaaS and digital brands.<br>London, United Kingdom</p>
+<nav class="social" aria-label="Social media"><a href="https://www.linkedin.com/company/66946365/">LinkedIn</a><a href="https://www.instagram.com/drdigital.marketing/">Instagram</a><a href="https://www.facebook.com/DrDigitalUK/">Facebook</a><a href="https://x.com/DrDigitalagency">X</a></nav></div>
+<div class="legal"><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="mailto:hello@thedrdigital.com">hello@thedrdigital.com</a><a href="tel:+447476593048" data-config="phone">+44 7476 593048</a></div>
+<p class="micro">© 2026 Dr. Digital</p>
+</div></footer>
+</body>
+</html>

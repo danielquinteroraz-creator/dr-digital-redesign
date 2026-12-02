@@ -1,0 +1,11 @@
+# PREVIEW ONLY: remove the "X-Robots-Tag: noindex, nofollow" line below when this site replaces www.thedrdigital.com
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-KkX375Cp3IFSw6L0urPQMA5NRHUMPzToguDKYQzZzNo=' 'sha256-jpFqWxygsSBxtOlB3QNufDSbQbkx8iy1YMPSwAIDHhU=' 'sha256-6GpQAK340TRjIkB/r1reYuD9CDo4Uo41dCmO0WgW+50=' 'sha256-EGe7SX6XorancFZ4awulMtJXNU/Mgo0O+Ms0AKRfrEY='; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+  X-Robots-Tag: noindex, nofollow
+
+/assets/*
+  Cache-Control: public, max-age=31536000
